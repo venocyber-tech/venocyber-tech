@@ -13,15 +13,15 @@
 ## 📊ＳＴＡＴＳ
 
 
-![Venocyber's GitHub stats](https://github-readme-stats.vercel.app/api?username=kingjux&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=tokyonight&show_icons=true)
+![Venocyber's GitHub stats](https://github-readme-stats.vercel.app/api?username=Termux-tools-and-commands&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=tokyonight&show_icons=true)
 
 <p align="center">
-  <a href="https://github.com/kingjux"><img src="https://github-readme-streak-stats.herokuapp.com?user=kingjux&theme=tokyonight&hide_border=false&properties=background&border=%239611C5FF" /></a>
+  <a href="https://github.com/Termux-tools-and-commands"><img src="https://github-readme-streak-stats.herokuapp.com?user=Termux-tools-and-commands&theme=tokyonight&hide_border=false&properties=background&border=%239611C5FF" /></a>
 </p>
 
 
 <p align="center">
-  <a href="https://github.com/kingjux"> <img  alt="Xcelsama's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/kingjux?cardType=github&theme=github-dark&preferLogin=true" />  </a>
+  <a href="https://github.com/Termux-tools-and-commands"> <img  alt="Xcelsama's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/Termux-tools-and-commands?cardType=github&theme=github-dark&preferLogin=true" />  </a>
 
 
 
