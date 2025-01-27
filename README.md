@@ -1,13 +1,13 @@
 ### Hi there 👋
-[![MasterHead](https://telegra.ph/file/12b0fb245e6b8ba4bf718.jpg)](https://github.com/Kingjux)
+[![MasterHead](https://qu.ax/VfLmV.jpg)](https://github.com/Termux-tools-and-commands)
 
 
-<h1 align="center"><b>нγ, ι αм Mr Venocyber tech African coders  </b><img src="https://giphy.com/gifs/hallmarkecards-cute-hallmark-shoebox-2A75RyXVzzSI2bx4Gj" width="35"></h1>
+<h1 align="center"><b>нγ, ι αм MR RICKY Indian coders  </b><img src="https://giphy.com/gifs/hallmarkecards-cute-hallmark-shoebox-2A75RyXVzzSI2bx4Gj" width="35"></h1>
 <p align="center">
     <img src="https://komarev.com/ghpvc/?username=kingjux&color=brightgreen&style=plastic&label=%F0%9F%91%80+Profile+Views">
 </p>
 
-![My card name](https://cardivo.vercel.app/api?name=Alexpiku%20Tech%20&description=Hey%20You%20Welcome%20To%20My%20Profile%20🌠&image=https://i.ibb.co/HtT3vjm/goku-gif-3.gif?q=tbn:ANd9GcR7aMC3bf4bg4l_nhYS2Un9FXbFYcB4T83Shjk8xSUZDh_D61LFpzbpeqLW&s=10?v=4&backgroundColor=%23e4f2f6&instagram=_venoflix2024_&github=kingjux-&)
+![My card name](https://cardivo.vercel.app/api?name=Termux-tools-and-commands%20&description=Hey%20You%20Welcome%20To%20My%20Profile%20🌠&image=https://i.ibb.co/HtT3vjm/goku-gif-3.gif?q=tbn:ANd9GcR7aMC3bf4bg4l_nhYS2Un9FXbFYcB4T83Shjk8xSUZDh_D61LFpzbpeqLW&s=10?v=4&backgroundColor=%23e4f2f6&instagram=_venoflix2024_&github=kingjux-&)
 
 
 ## 📊ＳＴＡＴＳ
